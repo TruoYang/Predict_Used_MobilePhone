@@ -1,2 +1,2 @@
-# Predict_Used_MobilePhone
-Machine Learning models train on 14k Chotot Dataset
+# Predict Used MobilePhone
+Aim to use Random Forest and XGBoost to train.
