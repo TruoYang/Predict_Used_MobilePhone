@@ -1,0 +1,8 @@
+{
+  "training_option": "9827",
+  "training_files": {
+    "9827": "../../data/9827prods.csv",
+    "11968": "../../data/11968prods.csv"
+  },
+  "test_file": "../../data/2062test.csv"
+}
